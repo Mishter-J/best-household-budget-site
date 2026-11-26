@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — Household Budget Planner</title>
+<meta name="description" content="Plan a household budget: track spending, set category limits, pay bills on time and grow savings goals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#dashboard" aria-label="HearthLedger home">
+    <span class="brand-mark" aria-hidden="true">H</span>
+    <span class="brand-text"><strong>HearthLedger</strong><small>household budget planner</small></span>
+  </a>
+  <nav class="main-nav" aria-label="Budget sections">
+    <a href="#dashboard" data-route="dashboard">Dashboard</a>
+    <a href="#transactions" data-route="transactions">Transactions</a>
+    <a href="#budgets" data-route="budgets">Budgets</a>
+    <a href="#savings" data-route="savings">Savings goals</a>
+    <a href="#bills" data-route="bills">Bills</a>
+    <a href="#reports" data-route="reports">Reports</a>
+  </nav>
+  <label class="month-picker">Month
+    <select id="month-select" aria-label="Choose budget month">
+      <option value="2026-11">November 2026</option>
+      <option value="2026-10">October 2026</option>
+    </select>
+  </label>
+</header>
+<main id="view" class="view" tabindex="-1"></main>
+<footer class="site-footer">
+  <p>HearthLedger keeps your figures on this device only. Add a transaction, change a limit or mark a bill paid — every total, bar and chart updates at once.</p>
+  <button id="reset-data" type="button" class="ghost-button">Restore the starter figures</button>
+</footer>
+<noscript><p class="noscript-note">HearthLedger needs JavaScript to add up your budget. The starter figures are listed in the data file that ships with this page.</p></noscript>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
